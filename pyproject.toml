@@ -1,0 +1,40 @@
+[project]
+name = "nudge-bandit"
+version = "0.1.0"
+description = "LLM-generated copy variants chosen by contextual bandits, with an offline policy-eval and rule-based copy-quality auditor"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.6.0",
+    "python-dotenv>=1.0.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "matplotlib>=3.8.0",
+]
+monitor = [
+    "streamlit>=1.32.0",
+    "altair>=5.2.0",
+    "pandas>=2.2.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

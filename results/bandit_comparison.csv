@@ -1,0 +1,7 @@
+env,bandit,cum_regret,achieved_total
+homogeneous,EpsilonGreedy(eps=0.1),71.0029,1167.5755
+homogeneous,EpsilonGreedy(eps=0.01),92.9396,1145.6387
+homogeneous,ThompsonSampling,47.9099,1190.6684
+heterogeneous,EpsilonGreedy(eps=0.1),274.5131,1038.0782
+heterogeneous,EpsilonGreedy(eps=0.01),212.5514,1100.0399
+heterogeneous,ThompsonSampling,250.8762,1061.7150

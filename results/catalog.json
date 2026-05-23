@@ -1,0 +1,142 @@
+[
+  {
+    "brief_name": "new_user_trial",
+    "arm_id": 0,
+    "style": "urgency",
+    "headline": "Your free trial ends in six hours tonight",
+    "body": "After it closes you keep your two completed lessons, but grammar drills lock until you upgrade. The 12-minute lesson in your queue is still inside the trial."
+  },
+  {
+    "brief_name": "new_user_trial",
+    "arm_id": 1,
+    "style": "social_proof",
+    "headline": "About 47,000 people finished a Spanish lesson this week",
+    "body": "Yours is queued and would take about twelve minutes — the one on why Spanish has two different verbs for to be."
+  },
+  {
+    "brief_name": "new_user_trial",
+    "arm_id": 2,
+    "style": "discount",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "new_user_trial",
+    "arm_id": 3,
+    "style": "value_prop",
+    "headline": "Twelve minutes of Spanish, picked up where you left off",
+    "body": "You're three days in and two lessons down. The next one in your queue covers ser versus estar — short, useful, and right where you stopped."
+  },
+  {
+    "brief_name": "new_user_trial",
+    "arm_id": 4,
+    "style": "curiosity",
+    "headline": "Why does Spanish have two different verbs for 'to be'?",
+    "body": "One is for what you are, the other is for where you are. Twelve minutes in your queue, ser versus estar."
+  },
+  {
+    "brief_name": "lapsing_commuter",
+    "arm_id": 5,
+    "style": "urgency",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "lapsing_commuter",
+    "arm_id": 6,
+    "style": "social_proof",
+    "headline": "About 23,500 learners restarted their Spanish lessons this month",
+    "body": "Offline mode is on by default, so the subway tunnels won't break your run again. You're 60 percent through Unit 4 — food and ordering."
+  },
+  {
+    "brief_name": "lapsing_commuter",
+    "arm_id": 7,
+    "style": "discount",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "lapsing_commuter",
+    "arm_id": 8,
+    "style": "value_prop",
+    "headline": "Your old subway commute still has room for Unit 4",
+    "body": "Offline mode is on, so signal in the tunnels does not matter. You paused 60 percent into food and ordering — pick up at the next station."
+  },
+  {
+    "brief_name": "lapsing_commuter",
+    "arm_id": 9,
+    "style": "curiosity",
+    "headline": "What did you pause at, 60 percent through Unit 4?",
+    "body": "Food and ordering — the unit's first restaurant scene is a few minutes away. Offline mode keeps it open even on the subway."
+  },
+  {
+    "brief_name": "annual_promo",
+    "arm_id": 10,
+    "style": "urgency",
+    "headline": "Forty percent off the annual plan ends this week",
+    "body": "Use code SPRING at checkout. Annual unlocks unlimited mistakes, full offline, and up to four profiles in your household — for the year."
+  },
+  {
+    "brief_name": "annual_promo",
+    "arm_id": 11,
+    "style": "social_proof",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "annual_promo",
+    "arm_id": 12,
+    "style": "discount",
+    "headline": "Your annual plan is forty percent off with code SPRING this week",
+    "body": "That covers unlimited mistakes, offline for the whole household, and up to four profiles for you. Less than half what a monthly add-on usually runs."
+  },
+  {
+    "brief_name": "annual_promo",
+    "arm_id": 13,
+    "style": "value_prop",
+    "headline": "What annual actually changes, day to day, for your household",
+    "body": "Unlimited mistakes for everyone, offline that survives flights and tunnels, and four profiles so kids and partner each get their own track."
+  },
+  {
+    "brief_name": "annual_promo",
+    "arm_id": 14,
+    "style": "curiosity",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "power_streak",
+    "arm_id": 15,
+    "style": "urgency",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "power_streak",
+    "arm_id": 16,
+    "style": "social_proof",
+    "headline": "8,900 power learners unlocked the new business Spanish unit in 48 hours",
+    "body": "It opens with a nine-minute lesson on the conditional tense — the kind that keeps your negotiation polite without going soft."
+  },
+  {
+    "brief_name": "power_streak",
+    "arm_id": 17,
+    "style": "discount",
+    "headline": "",
+    "body": ""
+  },
+  {
+    "brief_name": "power_streak",
+    "arm_id": 18,
+    "style": "value_prop",
+    "headline": "Your 312-day streak just unlocked a unit built for it",
+    "body": "Business Spanish — meetings, email, and negotiation vocab. It assumes you are already comfortable with the basics, which after 312 days you clearly are."
+  },
+  {
+    "brief_name": "power_streak",
+    "arm_id": 19,
+    "style": "curiosity",
+    "headline": "How does Spanish stay polite in a hard negotiation?",
+    "body": "The conditional tense — softer than the future, firmer than the imperfect. Your first business Spanish lesson covers it in nine minutes."
+  }
+]

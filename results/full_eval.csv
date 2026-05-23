@@ -1,0 +1,9 @@
+section,metric,algo,value,T,weight
+bandit_zoo,cum_regret,EpsilonGreedy(0.1),274.5130881826353,5000,1.0
+bandit_zoo,achieved_scalar_reward,EpsilonGreedy(0.1),990.0,5000,1.0
+bandit_zoo,cum_regret,ThompsonSampling,250.8762405804638,5000,1.0
+bandit_zoo,achieved_scalar_reward,ThompsonSampling,998.0,5000,1.0
+bandit_zoo,cum_regret,LinUCB(alpha=1.0),127.30360990766779,5000,1.0
+bandit_zoo,achieved_scalar_reward,LinUCB(alpha=1.0),1132.0,5000,1.0
+bandit_zoo,cum_regret,NeuralBandit(h=32),401.5852888828893,5000,1.0
+bandit_zoo,achieved_scalar_reward,NeuralBandit(h=32),867.0,5000,1.0
